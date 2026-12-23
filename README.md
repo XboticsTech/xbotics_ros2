@@ -9,7 +9,7 @@
 ![Version](https://img.shields.io/badge/Version-1.0.0-2563EB?style=flat-square)
 [![License](https://img.shields.io/badge/License-BSD--3--Clause-059669?style=flat-square)](https://opensource.org/licenses/BSD-3-Clause)
 
-**Native ROS 2 integration for PNDbotics robots. Leveraging CycloneDDS for direct `msg` communication and control, eliminating the need for intermediate SDK forwarding.**
+**Native ROS 2 integration for Xbotics robots. Leveraging CycloneDDS for direct `msg` communication and control, eliminating the need for intermediate SDK forwarding.**
 
 </div>
 
@@ -18,7 +18,7 @@
 - [System Requirements](#-system-requirements)
 - [Installation](#-installation)
   - [Install ROS 2 Humble](#install-ros-2-humble)
-  - [Install PNDbotics Packages](#install-pndbotics-packages)
+  - [Install Xbotics Packages](#install-xbotics-packages)
 - [Contributing](#-contributing)
 - [License](#-license)
 - [Contact](#-contact)
@@ -62,17 +62,17 @@ sudo apt upgrade
 sudo apt install ros-humble-desktop
 ```
 
-## Install PNDbotics Packages
+## Install Xbotics Packages
 
-### 1. Clone pnd_ros2
+### 1. Clone xbotics_ros2
 
 ```bash
-git clone https://github.com/pndbotics/pnd_ros2
+git clone https://github.com/XboticsTech/xbotics_ros2
 ```
 
 Description:
-- `cyclonedds_ws`: workspace for pndbotics ROS2 msg definitions.
-- `example`: ROS2 example programs for pndbotics robots.
+- `cyclonedds_ws`: workspace for Xbotics ROS2 msg definitions.
+- `example`: ROS2 example programs for Xbotics robots.
 
 ### 2. Install Dependencies
 
@@ -84,7 +84,7 @@ sudo apt install libyaml-cpp-dev
 
 ### 3. Build Cyclone DDS
 
-pndbotics robots use **cyclonedds 0.10.2**, so ROS2’s middleware must be switched accordingly.
+Xbotics robots use **cyclonedds 0.10.2**, so ROS2’s middleware must be switched accordingly.
 Refer to
 Before building, ensure **ROS2 environment variables are NOT auto-sourced**.  
 If `~/.bashrc` contains:
@@ -105,7 +105,7 @@ sudo gedit ~/.bashrc
 Build cmd:
 
 ```bash
-cd ~/pnd_ros2/cyclonedds_ws/src
+cd ~/xbotics_ros2/cyclonedds_ws/src
 git clone https://github.com/ros2/rmw_cyclonedds -b humble
 git clone https://github.com/eclipse-cyclonedds/cyclonedds -b releases/0.10.x
 cd ..
@@ -127,8 +127,8 @@ Feel free to open issues or pull requests.
 
 - Email: info@pndbotics.com
 - Wiki: https://wiki.pndbotics.com  
-- SDK: https://github.com/pndbotics/pnd_sdk_python  
-- Issues: https://github.com/pndbotics/pnd_mujoco/issues
+- SDK: https://github.com/XboticsTech/xbotics_sdk_python
+- Issues: https://github.com/XboticsTech/xbotics_ros2/issues
 
 # 📜 Version Log
 
@@ -141,8 +141,8 @@ Feel free to open issues or pull requests.
 
 <div align="center">
 
-[![Website](https://img.shields.io/badge/Website-PNDbotics-black?)](https://www.pndbotics.com)
-[![Twitter](https://img.shields.io/badge/Twitter-@PNDbotics-1DA1F2?logo=twitter&logoColor=white)](https://x.com/PNDbotics)
+[![Website](https://img.shields.io/badge/Website-Xbotics-black?)](https://www.pndbotics.com)
+[![Twitter](https://img.shields.io/badge/X-Follow-1DA1F2?logo=twitter&logoColor=white)](https://x.com/PNDbotics)
 [![YouTube](https://img.shields.io/badge/YouTube-ff0000?style=flat&logo=youtube&logoColor=white)](https://www.youtube.com/@PNDbotics)
 [![Bilibili](https://img.shields.io/badge/-bilibili-ff69b4?style=flat&labelColor=ff69b4&logo=bilibili&logoColor=white)](https://space.bilibili.com/303744535)
 

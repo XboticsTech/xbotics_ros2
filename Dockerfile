@@ -17,7 +17,7 @@ RUN apt update && \
     apt install -y ros-humble-desktop ros-humble-rmw-cyclonedds-cpp ros-humble-rosidl-generator-dds-idl libyaml-cpp-dev python3-colcon-common-extensions
 RUN echo 'source /opt/ros/humble/setup.bash' >> /root/.bashrc
 RUN source /opt/ros/humble/setup.bash
-RUN git clone https://github.com/pndbotics/pnd_ros2 && \
+RUN git clone https://github.com/XboticsTech/xbotics_ros2 pnd_ros2 && \
     cd pnd_ros2/cyclonedds_ws/src && \
     git clone https://github.com/ros2/rmw_cyclonedds -b humble  && \
     git clone https://github.com/eclipse-cyclonedds/cyclonedds -b releases/0.10.x && \
